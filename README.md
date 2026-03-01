@@ -1,9 +1,9 @@
-# 🌦️ Weather Prediction Simulator using Markov Chains
+# Weather Prediction Simulator using Markov Chains
 
 A probabilistic weather simulation project built using Python to demonstrate how **Markov Chains** model real-world stochastic systems.
 
 
-## 📌 Overview
+## Overview
 
 This project simulates weather evolution where the next day's weather depends only on the current day's condition.
 
@@ -15,7 +15,7 @@ It demonstrates core concepts used in:
 - Data Science simulations
 
 
-## 🧠 Markov Chain Concept
+## Markov Chain Concept
 
 A Markov Process follows:
 
@@ -25,14 +25,14 @@ Meaning:
 > Future state depends only on the present state.
 
 
-## 🌤️ Weather States
+## Weather States
 
 - Sunny ☀️
 - Cloudy ☁️
 - Rainy 🌧️
 
 
-## ✨ Features
+## Features
 
 - Markov Chain weather simulation
 - Statistical analysis
@@ -42,7 +42,7 @@ Meaning:
 - Reproducible simulation
 
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - Python
 - NumPy
