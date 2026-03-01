@@ -49,3 +49,11 @@ Meaning:
 - Matplotlib
 - Markov Chains (Probability Theory)
 
+##  Output
+<img width="1027" height="470" alt="image" src="https://github.com/user-attachments/assets/b345000f-3096-4f62-be81-1478ba1168cf" />
+
+<img width="609" height="470" alt="image" src="https://github.com/user-attachments/assets/9724580e-c01d-4e18-b410-b04842c3fe96" />
+
+<img width="1314" height="615" alt="image" src="https://github.com/user-attachments/assets/8817983c-feb7-44c2-8723-f37ab702689f" />
+
+
